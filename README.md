@@ -19,6 +19,7 @@ barobaro_dsa/
 │   ├── syntax-tutor/    C 문법이 막혔을 때 (16개)
 │   └── ds-simulator/    자료구조가 움직이는 과정을 따라갈 때 (16개)
 ├── leetcode/            장별 추천 LeetCode 문제와 C, Java, Python 풀이 (14개 장, 42문제)
+├── examples/            책 본문의 완성 코드 예제와 C++, Java, Python 버전 (14개 장, 61개)
 └── assets/              README에 쓰는 이미지
 ```
 
@@ -47,6 +48,7 @@ ChatGPT, Claude, Gemini 같은 대화형 AI라면 어디에 붙여 넣어도 됩
 |---|---|
 | 책 예제에 모르는 C 문법이 나왔다 | [syntax/c](syntax/c/README.md)에서 같은 주제 파일 |
 | C 코드를 파이썬이나 자바와 비교해 보고 싶다 | [syntax](syntax/README.md)의 주제별 목록 |
+| 책 예제를 C++, Java, Python으로도 보고 싶다 | [examples](examples/README.md)의 장별 폴더 |
 | 코드 한 줄이 이해되지 않는다 | [막힌 줄 설명받기](prompts/syntax-tutor/01-explain-line.md) |
 | 컴파일 오류 메시지를 모르겠다 | [오류 메시지 해석하기](prompts/syntax-tutor/02-read-error.md) |
 | 실행하면 Segmentation fault로 멈춘다 | [실행 중에 멈춘 원인 찾기](prompts/syntax-tutor/05-runtime-crash.md) |
