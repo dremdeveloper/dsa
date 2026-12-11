@@ -1,14 +1,12 @@
-# 자바 문법 예제
+# java
 
-책의 C 코드와 같은 내용을 자바로 옮긴 문법 예제 24개입니다. 학교 수업이나 회사에서 자바를 먼저 배운 사람이 C 코드를 읽을 때 옆에 띄워 두고 비교하거나, 책에서 배운 자료구조를 자바로 다시 짜 보며 복습할 때 씁니다.
+책의 C 코드와 같은 내용을 자바로 옮긴 문법 예제 24개입니다. 자바를 먼저 배웠다면 C 코드 옆에 띄워 두고 비교하거나, 책의 자료구조를 자바로 다시 짜 보며 복습할 때 씁니다.
 
-자바에는 C의 포인터가 없지만 객체를 담는 변수는 모두 객체의 위치를 가리키는 참조라서, C의 `Node *next`가 자바에서는 `Node next`로 적힐 뿐 하는 일은 같습니다. 11번부터 13번까지가 이 대응을 다룹니다.
-
-[실행 환경](#실행-환경-준비) · [실행 방법](#실행-방법) · [파일 목록](#파일-목록) · [자주 막히는 곳](#자주-막히는-곳) · [표준 라이브러리 대응표](#표준-라이브러리-대응표) · [주제별로 네 언어 비교하기](../README.md)
+자바에는 포인터가 없지만 객체를 담는 변수는 모두 참조입니다. C의 `Node *next`가 자바에서는 `Node next`로 적힐 뿐 하는 일은 같습니다. 11번부터 13번까지가 이 대응을 다룹니다.
 
 ## 실행 환경 준비
 
-자바 11 이상의 JDK(자바 개발 도구)가 필요합니다. JDK는 여러 곳에서 배포하는데, 무료로 쓸 수 있는 것으로는 [Adoptium의 Temurin](https://adoptium.net/)이 있습니다. 설치한 뒤 터미널에서 `java -version`으로 버전을 확인합니다.
+자바 11 이상의 JDK(자바 개발 도구)가 필요합니다. 무료 배포판으로 [Adoptium의 Temurin](https://adoptium.net/)이 있습니다. 설치한 뒤 `java -version`으로 버전을 확인합니다.
 
 | 운영체제 | 준비 방법 |
 |---|---|
@@ -24,16 +22,16 @@
 java Ex07Array.java
 ```
 
-자바 17 이하에서 한글 때문에 컴파일 오류가 나면, 소스를 UTF-8로 읽도록 지정해 따로 컴파일한 뒤 실행합니다. 자바 18부터는 UTF-8이 기본이라 이 문제가 없습니다.
+자바 17 이하에서 한글 때문에 컴파일 오류가 나면 UTF-8로 읽도록 지정해 따로 컴파일합니다. 자바 18부터는 UTF-8이 기본입니다.
 
 ```text
 javac -encoding UTF-8 Ex07Array.java
 java Ex07Array
 ```
 
-자바는 클래스 이름이 숫자로 시작할 수 없어서 파일 이름 앞에 Ex를 붙였습니다. 파일 이름과 그 안의 public 클래스 이름이 같아야 하므로, 파일 이름을 바꾸려면 클래스 이름도 함께 바꿔야 합니다.
+자바는 클래스 이름이 숫자로 시작할 수 없어서 파일 이름 앞에 Ex를 붙였습니다. 파일 이름과 public 클래스 이름이 같아야 하므로, 파일 이름을 바꾸면 클래스 이름도 바꿔야 합니다.
 
-이 폴더의 24개 파일은 `javac --release 11 -Xlint:all`로 경고 없이 컴파일되고, 자바 21에서 `java 파일이름.java`로 하나씩 실행해 맨 아래 주석의 Output과 결과가 같은 것을 확인했습니다.
+24개 파일 모두 `javac --release 11 -Xlint:all`로 경고 없이 컴파일됩니다. 자바 21에서 하나씩 실행해 맨 아래 주석의 Output과 같은 것을 확인했습니다.
 
 ## 파일 목록
 
@@ -64,7 +62,7 @@ java Ex07Array
 | 23 | [Ex23TimeRandom.java](Ex23TimeRandom.java) | Random과 씨앗 값, System.nanoTime으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
 | 24 | [Ex24StandardLibrary.java](Ex24StandardLibrary.java) | ArrayDeque 스택과 큐, PriorityQueue, HashMap과 TreeMap, HashSet, 인접 리스트, 이진 탐색 |
 
-05번만 키보드 입력을 받습니다. 파일 맨 아래 Input에 적힌 세 줄을 그대로 입력하거나, 그 세 줄을 `input.txt`로 저장한 뒤 `java Ex05InputOutput.java < input.txt`로 실행합니다.
+05번만 키보드 입력을 받습니다. 파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `java Ex05InputOutput.java < input.txt`로 실행합니다.
 
 22번의 assert는 기본으로 꺼져 있습니다. 켜서 실행하려면 `java -ea Ex22ErrorHandling.java`처럼 `-ea`를 붙입니다.
 
@@ -73,7 +71,7 @@ java Ex07Array
 | 막히는 곳 | 무슨 일이 생기는가 | 볼 파일 |
 |---|---|---|
 | 문자열을 `==`로 비교하기 | `==`는 같은 객체인지를 봅니다. 내용이 같아도 따로 만든 문자열이면 false가 나오므로 `equals`를 씁니다 | 09, 11 |
-| `Integer`를 `==`로 비교하기 | -128부터 127까지는 미리 만들어 둔 객체를 같이 써서 `==`가 true지만, 기본 설정에서 128부터는 false가 나옵니다. 값 비교는 `equals`로 합니다 | 11 |
+| `Integer`를 `==`로 비교하기 | -128부터 127까지는 미리 만든 객체를 같이 써서 `==`가 true입니다. 기본 설정에서 128부터는 false입니다. 값 비교는 `equals`로 합니다 | 11 |
 | int 오버플로 | 범위를 넘으면 오류 없이 반대쪽 끝으로 돌아간 값이 됩니다. 합계가 커질 수 있으면 long을 씁니다 | 01 |
 | 음수의 `%` | `-7 % 2`는 -1입니다. 원형 큐 인덱스처럼 늘 0 이상이 필요하면 `Math.floorMod`를 씁니다 | 02 |
 | `Scanner`로 많은 입력 읽기 | 입력이 많으면 느립니다. `BufferedReader`와 `StringTokenizer`로 읽고, 출력은 `StringBuilder`에 모아 한 번에 합니다 | 05 |
@@ -81,7 +79,7 @@ java Ex07Array
 | 비교 함수의 뺄셈 | `(a, b) -> a - b`는 값이 크면 오버플로로 순서가 틀립니다. `Integer.compare(a, b)`를 씁니다 | 17 |
 | 순회 중에 컬렉션 수정 | 향상된 for 문 안에서 `list.remove`를 하면 ConcurrentModificationException이 납니다. `Iterator.remove`나 `removeIf`를 씁니다 | 21 |
 | 제네릭에 기본형 쓰기 | `ArrayList<int>`는 쓸 수 없어서 `ArrayList<Integer>`로 씁니다. 값이 객체로 바뀌어(박싱) 저장되므로 int 배열보다 메모리를 더 씁니다 | 20 |
-| 자바에서도 생기는 메모리 누수 | 다 쓴 객체를 리스트나 static 필드에 계속 넣어 두면 참조가 남아 있어서 가비지 컬렉터가 회수하지 못합니다. 배열로 만든 스택에서 pop한 칸을 null로 비우지 않을 때도 같은 일이 생깁니다 | 14 |
+| 자바에서도 생기는 메모리 누수 | 다 쓴 객체를 리스트나 static 필드에 계속 두면 가비지 컬렉터가 회수하지 못합니다. 배열 스택에서 pop한 칸을 null로 비우지 않을 때도 그렇습니다 | 14 |
 
 ## 표준 라이브러리 대응표
 
@@ -97,8 +95,13 @@ java Ex07Array
 | 정렬 | `Arrays.sort`, `Collections.sort` | O(n log n). 객체 정렬은 안정 정렬 | 17 |
 | 이진 탐색 | `Arrays.binarySearch`, `Collections.binarySearch` | O(log n) | 24 |
 
-자바에는 `Stack` 클래스도 있지만, 자바 공식 문서는 Stack 대신 Deque의 구현체를 쓰라고 권합니다. 24번 파일에 그 내용을 적어 두었습니다.
+자바에는 `Stack` 클래스도 있지만 공식 문서는 Deque 구현체를 쓰라고 권합니다. 자세한 내용은 24번 파일에 있습니다.
 
 ## 막혔을 때
 
-책의 C 코드를 자바와 나란히 놓고 읽으려면 [아는 언어와 나란히 놓고 읽기](../../prompts/syntax-tutor/03-compare-language.md)를 씁니다. C의 포인터와 자바의 참조가 어떻게 다른지 내 말로 정리해 보고 싶으면 [내 말로 설명하고 검사받기](../../prompts/syntax-tutor/08-explain-back.md)를 씁니다.
+| 상황 | 볼 곳 |
+|---|---|
+| C 코드를 자바와 나란히 놓고 읽고 싶다 | [syntax-tutor/03](../../prompts/syntax-tutor/03-compare-language.md) |
+| C의 포인터와 자바의 참조 차이를 내 말로 정리하고 싶다 | [syntax-tutor/08](../../prompts/syntax-tutor/08-explain-back.md) |
+
+상위 폴더의 [syntax/README.md](../README.md)에 네 언어를 주제별로 비교한 표가 있습니다.

@@ -1,20 +1,18 @@
-# C 문법 예제
+# c
 
-책의 모든 코드는 C로 되어 있습니다. 이 폴더에는 책에서 따로 설명하지 않는 C 문법 가운데 자료구조와 알고리즘 코드를 읽고 쓰는 데 필요한 것을 24개 파일로 모았습니다.
+책에서 따로 설명하지 않는 C 문법 가운데 자료구조 코드를 읽고 쓰는 데 필요한 것을 24개 파일로 모았습니다.
 
-C를 처음 배운다면 01번부터 순서대로 읽습니다. 다른 언어를 먼저 배웠다면 그 언어 폴더의 같은 번호 파일을 옆에 띄워 두고 읽으면, 같은 일을 C에서는 어떻게 적는지가 바로 비교됩니다.
-
-[실행 환경](#실행-환경-준비) · [실행 방법](#실행-방법) · [파일 목록](#파일-목록) · [자주 막히는 곳](#자주-막히는-곳) · [표준 라이브러리 대응표](#표준-라이브러리-대응표) · [주제별로 네 언어 비교하기](../README.md)
+C를 처음 배운다면 01번부터 순서대로 읽습니다. 다른 언어를 먼저 배웠다면 그 언어 폴더의 같은 번호 파일을 옆에 띄워 두고 읽습니다.
 
 ## 실행 환경 준비
 
 | 운영체제 | 준비 방법 | 확인 명령 |
 |---|---|---|
-| 윈도우 | 비주얼 스튜디오를 설치할 때 "C++를 사용한 데스크톱 개발"을 고르거나, WSL(윈도우 안에서 리눅스를 실행하는 기능)을 설치한 뒤 리눅스 방법을 따릅니다 | 비주얼 스튜디오는 "Developer Command Prompt"에서 `cl`, WSL은 `gcc --version` |
+| 윈도우 | Visual Studio를 설치할 때 "C++를 사용한 데스크톱 개발"을 고르거나, WSL(윈도우 안에서 리눅스를 실행하는 기능)을 설치한 뒤 리눅스 방법을 따릅니다 | Visual Studio는 "Developer Command Prompt"에서 `cl`, WSL은 `gcc --version` |
 | macOS | 터미널에서 `xcode-select --install`을 실행해 명령줄 도구를 설치합니다. 이때 `gcc` 명령은 clang으로 연결됩니다 | `gcc --version` |
 | 리눅스 (우분투) | `sudo apt install build-essential` | `gcc --version` |
 
-메모리 오류 검사 도구(AddressSanitizer)를 쓰려면 리눅스, WSL, macOS가 편합니다. 윈도우의 MinGW gcc는 이 도구를 지원하지 않고, 비주얼 스튜디오에서는 `/fsanitize=address` 옵션으로 켭니다.
+메모리 오류 검사 도구(AddressSanitizer)는 리눅스, WSL, macOS에서 쓰기 편합니다. 윈도우의 MinGW gcc는 지원하지 않고, Visual Studio에서는 `/fsanitize=address` 옵션으로 켭니다.
 
 ## 실행 방법
 
@@ -23,20 +21,20 @@ gcc -Wall -Wextra -o 07_array 07_array.c
 ./07_array
 ```
 
-`-Wall -Wextra`는 실수일 가능성이 높은 코드에 경고를 띄워 주는 옵션입니다. 경고는 오류가 아니라서 실행 파일은 만들어지지만, 이 폴더의 예제는 모두 경고 없이 컴파일되므로 경고가 나왔다면 코드를 고치다 생긴 실수일 가능성이 높습니다.
+`-Wall -Wextra`는 실수일 가능성이 높은 코드에 경고를 띄웁니다. 이 폴더의 예제는 모두 경고 없이 컴파일되므로, 경고가 나왔다면 고치다 생긴 실수일 가능성이 높습니다.
 
-배열 범위를 넘거나 해제한 메모리를 다시 쓰는 실수를 실행 중에 잡아내려면 아래처럼 컴파일합니다. 문제가 생기면 그 자리에서 멈추고 몇 번째 줄인지 알려 줍니다.
+배열 범위를 넘거나 해제한 메모리를 다시 쓰는 실수는 아래처럼 컴파일하면 잡힙니다. 문제가 생긴 자리에서 멈추고 줄 번호를 알려 줍니다.
 
 ```text
 gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 ./07_array
 ```
 
-이 폴더의 24개 파일은 gcc 13(64비트 리눅스)에서 `-std=c11 -Wall -Wextra -pedantic`으로 경고 없이 컴파일되고, 위 검사 옵션을 켠 상태로도 오류 없이 실행되는 것을 확인했습니다. `-std=c99`로 컴파일해도 경고가 없습니다.
+24개 파일 모두 gcc 13(64비트 리눅스)에서 `-std=c99`와 `-std=c11`, `-Wall -Wextra -pedantic`으로 경고 없이 컴파일됩니다. 위 검사 옵션을 켜고도 오류 없이 실행됩니다.
 
-### 비주얼 스튜디오에서 실행할 때
+### Visual Studio에서 실행할 때
 
-- 05번처럼 scanf를 쓰는 코드에서 C4996 경고가 오류로 바뀌어 빌드가 멈출 수 있습니다. 비주얼 스튜디오는 SDL 검사가 켜진 프로젝트에서 이 경고를 오류로 다룹니다. 05번 파일은 맨 위에 `#define _CRT_SECURE_NO_WARNINGS`를 넣어 두어서 그대로 빌드됩니다.
+- scanf를 쓰는 코드는 C4996 경고가 오류로 바뀌어 빌드가 멈출 수 있습니다. SDL 검사가 켜진 프로젝트에서 그렇습니다. 05번 파일은 맨 위에 `#define _CRT_SECURE_NO_WARNINGS`를 넣어 두어 그대로 빌드됩니다.
 - 한글이 깨지면 프로젝트 속성의 C/C++ > 명령줄 > 추가 옵션에 `/utf-8`을 넣습니다.
 
 ## 파일 목록
@@ -68,7 +66,7 @@ gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 | 23 | [23_time_random.c](23_time_random.c) | srand와 rand, 씨앗 값, clock으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
 | 24 | [24_standard_library.c](24_standard_library.c) | C에는 없는 것, qsort와 bsearch, 배열로 바로 쓰는 스택과 큐 |
 
-05번만 키보드 입력을 받습니다. 파일 맨 아래 Input에 적힌 세 줄을 그대로 입력하거나, 그 세 줄을 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
+05번만 키보드 입력을 받습니다. 파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
 
 ## 자주 막히는 곳
 
@@ -88,7 +86,7 @@ gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 
 ## 표준 라이브러리 대응표
 
-C 표준 라이브러리에는 스택, 큐, 해시 테이블 같은 자료구조가 들어 있지 않습니다. 그래서 책에서 이것들을 직접 구현하며 원리를 배우는 것이고, 코딩 테스트를 C로 볼 때도 필요한 자료구조를 직접 짜야 합니다. 표준 라이브러리에서 바로 쓸 수 있는 것은 아래 정도입니다.
+C 표준 라이브러리에는 스택, 큐, 해시 테이블이 없습니다. 그래서 책에서 직접 구현하며 원리를 배우고, 코딩 테스트를 C로 볼 때도 직접 짜야 합니다. 바로 쓸 수 있는 것은 아래 정도입니다.
 
 | 필요한 것 | C에서 쓰는 방법 | 볼 파일 |
 |---|---|---|
@@ -97,8 +95,15 @@ C 표준 라이브러리에는 스택, 큐, 해시 테이블 같은 자료구조
 | 스택과 큐 | 배열과 top, front, rear 변수로 직접 구현 | 24 |
 | 크기가 늘어나는 배열 | `realloc`으로 직접 구현 | 15 |
 | 연결 리스트, 트리 | 구조체와 malloc으로 직접 구현 | 13, 14 |
-| 메모리 채우기와 복사 | `memset`, `memcpy` (string.h). memset은 바이트 단위로 채웁니다 | [문법 튜터 15](../../prompts/syntax-tutor/15-library-function.md) |
+| 메모리 채우기와 복사 | `memset`, `memcpy` (string.h). memset은 바이트 단위로 채웁니다 | [syntax-tutor/15](../../prompts/syntax-tutor/15-library-function.md) |
 
 ## 막혔을 때
 
-예제의 한 줄이 이해되지 않으면 [막힌 줄 설명받기](../../prompts/syntax-tutor/01-explain-line.md), 코드를 고치다 Segmentation fault가 나면 [실행 중에 멈춘 프로그램 원인 찾기](../../prompts/syntax-tutor/05-runtime-crash.md) 프롬프트를 씁니다. `Node **head`나 `int (*cmp)(...)` 같은 선언이 읽히지 않으면 [복잡한 선언 읽기](../../prompts/syntax-tutor/06-read-declaration.md)를, 포인터와 malloc이 메모리를 어떻게 바꾸는지 그림으로 보고 싶으면 [메모리 따라가기](../../prompts/ds-simulator/02-memory-trace.md)를 씁니다.
+| 상황 | 볼 곳 |
+|---|---|
+| 예제의 한 줄이 이해되지 않는다 | [syntax-tutor/01](../../prompts/syntax-tutor/01-explain-line.md) |
+| 고치다가 Segmentation fault가 난다 | [syntax-tutor/05](../../prompts/syntax-tutor/05-runtime-crash.md) |
+| `Node **head`, `int (*cmp)(...)`가 읽히지 않는다 | [syntax-tutor/06](../../prompts/syntax-tutor/06-read-declaration.md) |
+| 포인터와 malloc이 메모리를 어떻게 바꾸는지 보고 싶다 | [ds-simulator/02](../../prompts/ds-simulator/02-memory-trace.md) |
+
+상위 폴더의 [syntax/README.md](../README.md)에 네 언어를 주제별로 비교한 표가 있습니다.
