@@ -2,7 +2,9 @@
 
 책에서 따로 설명하지 않는 C 문법 가운데 자료구조 코드를 읽고 쓰는 데 필요한 것을 24개 파일로 모았습니다.
 
-C를 처음 배운다면 01번부터 순서대로 읽습니다. 다른 언어를 먼저 배웠다면 그 언어 폴더의 같은 번호 파일을 옆에 띄워 두고 읽습니다.
+C를 처음 배운다면 01번부터 순서대로 읽습니다.
+
+다른 언어를 먼저 배웠다면 그 언어 폴더의 같은 번호 파일을 옆에 띄워 두고 읽습니다.
 
 ## 실행 환경 준비
 
@@ -12,7 +14,9 @@ C를 처음 배운다면 01번부터 순서대로 읽습니다. 다른 언어를
 | macOS | 터미널에서 `xcode-select --install`을 실행해 명령줄 도구를 설치합니다. 이때 `gcc` 명령은 clang으로 연결됩니다 | `gcc --version` |
 | 리눅스 (우분투) | `sudo apt install build-essential` | `gcc --version` |
 
-메모리 오류 검사 도구(AddressSanitizer)는 리눅스, WSL, macOS에서 쓰기 편합니다. 윈도우의 MinGW gcc는 지원하지 않고, Visual Studio에서는 `/fsanitize=address` 옵션으로 켭니다.
+메모리 오류 검사 도구(AddressSanitizer)는 리눅스, WSL, macOS에서 쓰기 편합니다.
+
+윈도우의 MinGW gcc는 지원하지 않고, Visual Studio에서는 `/fsanitize=address` 옵션으로 켭니다.
 
 ## 실행 방법
 
@@ -21,20 +25,28 @@ gcc -Wall -Wextra -o 07_array 07_array.c
 ./07_array
 ```
 
-`-Wall -Wextra`는 실수일 가능성이 높은 코드에 경고를 띄웁니다. 이 폴더의 예제는 모두 경고 없이 컴파일되므로, 경고가 나왔다면 고치다 생긴 실수일 가능성이 높습니다.
+`-Wall -Wextra`는 실수일 가능성이 높은 코드에 경고를 띄웁니다.
 
-배열 범위를 넘거나 해제한 메모리를 다시 쓰는 실수는 아래처럼 컴파일하면 잡힙니다. 문제가 생긴 자리에서 멈추고 줄 번호를 알려 줍니다.
+이 폴더의 예제는 모두 경고 없이 컴파일되므로, 경고가 나왔다면 고치다 생긴 실수일 가능성이 높습니다.
+
+배열 범위를 넘거나 해제한 메모리를 다시 쓰는 실수는 아래처럼 컴파일하면 잡힙니다.
+
+문제가 생긴 자리에서 멈추고 줄 번호를 알려 줍니다.
 
 ```text
 gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 ./07_array
 ```
 
-24개 파일 모두 gcc 13(64비트 리눅스)에서 `-std=c99`와 `-std=c11`, `-Wall -Wextra -pedantic`으로 경고 없이 컴파일됩니다. 위 검사 옵션을 켜고도 오류 없이 실행됩니다.
+24개 파일 모두 gcc 13(64비트 리눅스)에서 `-std=c99`와 `-std=c11`, `-Wall -Wextra -pedantic`으로 경고 없이 컴파일됩니다.
+
+위 검사 옵션을 켜고도 오류 없이 실행됩니다.
 
 ### Visual Studio에서 실행할 때
 
-- scanf를 쓰는 코드는 C4996 경고가 오류로 바뀌어 빌드가 멈출 수 있습니다. SDL 검사가 켜진 프로젝트에서 그렇습니다. 05번 파일은 맨 위에 `#define _CRT_SECURE_NO_WARNINGS`를 넣어 두어 그대로 빌드됩니다.
+- SDL 검사가 켜진 프로젝트에서는 scanf를 쓰는 코드가 C4996 오류로 빌드되지 않을 수 있습니다.
+
+  05번 파일은 맨 위에 `#define _CRT_SECURE_NO_WARNINGS`를 넣어 두어 그대로 빌드됩니다.
 - 한글이 깨지면 프로젝트 속성의 C/C++ > 명령줄 > 추가 옵션에 `/utf-8`을 넣습니다.
 
 ## 파일 목록
@@ -66,7 +78,9 @@ gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 | 23 | [23_time_random.c](23_time_random.c) | srand와 rand, 씨앗 값, clock으로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
 | 24 | [24_standard_library.c](24_standard_library.c) | C에는 없는 것, qsort와 bsearch, 배열로 바로 쓰는 스택과 큐 |
 
-05번만 키보드 입력을 받습니다. 파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
+05번만 키보드 입력을 받습니다.
+
+파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
 
 ## 자주 막히는 곳
 
@@ -86,7 +100,9 @@ gcc -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_array.c
 
 ## 표준 라이브러리 대응표
 
-C 표준 라이브러리에는 스택, 큐, 해시 테이블이 없습니다. 그래서 책에서 직접 구현하며 원리를 배우고, 코딩 테스트를 C로 볼 때도 직접 짜야 합니다. 바로 쓸 수 있는 것은 아래 정도입니다.
+C 표준 라이브러리에는 스택, 큐, 해시 테이블이 없습니다. 그래서 책에서 직접 구현하며 원리를 배우고, 코딩 테스트를 C로 볼 때도 직접 짜야 합니다.
+
+바로 쓸 수 있는 것은 아래 정도입니다.
 
 | 필요한 것 | C에서 쓰는 방법 | 볼 파일 |
 |---|---|---|

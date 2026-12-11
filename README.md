@@ -32,9 +32,13 @@ gcc -Wall -Wextra -o 07_array 07_array.c
 ./07_array
 ```
 
-예제는 C99, Python 3.8, C++17, Java 11 이상에서 실행됩니다. 언어별 설치와 실행 방법은 [syntax/README.md](syntax/README.md)에 있습니다.
+예제는 C99, Python 3.8, C++17, Java 11 이상에서 실행됩니다.
 
-프롬프트는 파일을 열어 `## 프롬프트` 아래 코드 블록을 복사하고, `{ }` 부분만 내 코드와 값으로 바꿔 씁니다. ChatGPT, Claude, Gemini 같은 대화형 AI라면 어디에 붙여 넣어도 됩니다.
+언어별 설치와 실행 방법은 [syntax/README.md](syntax/README.md)에 있습니다.
+
+프롬프트는 파일을 열어 `## 프롬프트` 아래 코드 블록을 복사하고, `{ }` 부분만 내 코드와 값으로 바꿔 씁니다.
+
+ChatGPT, Claude, Gemini 같은 대화형 AI라면 어디에 붙여 넣어도 됩니다.
 
 ## 막혔을 때 찾아갈 곳
 
@@ -54,7 +58,9 @@ gcc -Wall -Wextra -o 07_array 07_array.c
 
 ## 질문과 오류 제보
 
-책 내용과 예제에 대한 질문은 [카카오톡 오픈채팅방](https://open.kakao.com/o/gX0WnTCf)에서 받습니다. 예제 코드의 오류나 오탈자는 [Issues](https://github.com/dremdeveloper/barobaro_dsa/issues)에 남겨 주세요.
+책 내용과 예제에 대한 질문은 [카카오톡 오픈채팅방](https://open.kakao.com/o/gX0WnTCf)에서 받습니다.
+
+예제 코드의 오류나 오탈자는 [Issues](https://github.com/dremdeveloper/barobaro_dsa/issues)에 남겨 주세요.
 
 ## 저자
 

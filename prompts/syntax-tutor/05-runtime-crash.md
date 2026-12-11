@@ -2,18 +2,30 @@
 
 컴파일은 되는데 실행하면 `Segmentation fault`로 멈추거나 아무 출력 없이 끝날 때 씁니다.
 
-자료구조 코드에서 이런 오류는 대부분 셋 중 하나입니다. NULL 포인터를 따라갔거나, 배열 범위를 넘었거나, 해제한 메모리를 다시 썼습니다. 이 프롬프트는 오류 보고서 읽는 법을 알려 주고, 원인이 된 값은 질문으로 내가 찾게 합니다.
+자료구조 코드에서 이런 오류는 대부분 셋 중 하나입니다.
+
+NULL 포인터를 따라갔거나, 배열 범위를 넘었거나, 해제한 메모리를 다시 썼습니다.
+
+이 프롬프트는 오류 보고서 읽는 법을 알려 주고, 원인이 된 값은 질문으로 내가 찾게 합니다.
 
 ## 준비
 
-먼저 AddressSanitizer(ASan)를 켜고 다시 컴파일해 실행합니다. ASan은 gcc와 clang에 들어 있는 메모리 검사 도구입니다. 잘못된 메모리에 접근하는 순간 멈추고 몇 번째 줄인지 알려 줍니다.
+먼저 AddressSanitizer(ASan)를 켜고 다시 컴파일해 실행합니다.
+
+ASan은 gcc와 clang에 들어 있는 메모리 검사 도구입니다.
+
+잘못된 메모리에 접근하는 순간 멈추고 몇 번째 줄인지 알려 줍니다.
 
 ```bash
 gcc -g -fsanitize=address -o main main.c
 ./main
 ```
 
-윈도우의 MinGW gcc는 ASan을 지원하지 않습니다. WSL이나 Visual Studio의 `/fsanitize=address` 옵션을 씁니다. ASan을 쓸 수 없으면 터미널에 보인 내용을 `Segmentation fault` 한 줄이라도 그대로 넣습니다.
+윈도우의 MinGW gcc는 ASan을 지원하지 않습니다.
+
+WSL이나 Visual Studio의 `/fsanitize=address` 옵션을 씁니다.
+
+ASan을 쓸 수 없으면 터미널에 보인 내용을 `Segmentation fault` 한 줄이라도 그대로 넣습니다.
 
 ## 프롬프트
 
@@ -40,7 +52,9 @@ C로 자료구조를 공부하는 중이야. 컴파일은 되는데 실행하면
 
 ## 예시
 
-오류 출력은 gcc 13과 ASan이 실제로 낸 내용에서 파일 경로만 줄인 것입니다. 주소와 프로세스 번호(`==535==`)는 실행할 때마다 다릅니다.
+오류 출력은 gcc 13과 ASan이 실제로 낸 내용에서 파일 경로만 줄인 것입니다.
+
+주소와 프로세스 번호(`==535==`)는 실행할 때마다 다릅니다.
 
 ```text
 C로 자료구조를 공부하는 중이야. 컴파일은 되는데 실행하면 프로그램이 멈춰.
@@ -94,11 +108,19 @@ ASan 없이 컴파일하면 같은 코드가 `Segmentation fault (core dumped)` 
 
 ## 예상 답변
 
-> 볼 곳은 세 줄입니다. `SEGV on unknown address 0x000000000008`은 0x8번지를 읽으려다 멈췄다는 뜻입니다. `address points to the zero page`는 그 주소가 NULL 근처라는 뜻이고, `#0 ... in last_value crash.c:11`이 멈춘 위치입니다.
+> 볼 곳은 세 줄입니다.
 >
-> 0이 아니라 8인 이유는 `cur->next`가 NULL에서 next 멤버까지의 거리만큼 떨어진 곳을 읽기 때문입니다. 이 환경에서 Node는 int 4바이트, 빈 공간 4바이트, 포인터 8바이트 순서라 next가 8바이트 뒤에 있습니다.
+> `SEGV on unknown address 0x000000000008`은 0x8번지를 읽으려다 멈췄다는 뜻입니다.
 >
-> 그러면 11번째 줄에서 cur가 NULL이 되려면 last_value에 무엇이 넘어와야 할까요? 20번째 줄에서 넘긴 값을 보고 답해 주세요.
+> `address points to the zero page`는 그 주소가 NULL 근처라는 뜻이고, `#0 ... in last_value crash.c:11`이 멈춘 위치입니다.
+>
+> 0이 아니라 8인 이유는 `cur->next`가 NULL에서 next 멤버까지의 거리만큼 떨어진 곳을 읽기 때문입니다.
+>
+> 이 환경에서 Node는 int 4바이트, 빈 공간 4바이트, 포인터 8바이트 순서라 next가 8바이트 뒤에 있습니다.
+>
+> 그러면 11번째 줄에서 cur가 NULL이 되려면 last_value에 무엇이 넘어와야 할까요?
+>
+> 20번째 줄에서 넘긴 값을 보고 답해 주세요.
 
 ## 자주 만나는 오류
 
@@ -113,4 +135,6 @@ ASan 없이 컴파일하면 같은 코드가 `Segmentation fault (core dumped)` 
 
 ## 확인하기
 
-고친 뒤에도 ASan을 켠 채 다시 실행해서 보고서가 더 나오지 않는지 봅니다. stack-buffer-overflow는 [c/07_array.c](../../syntax/c/07_array.c)의 반복 조건 `i < n`을 `i <= n`으로 바꾸면 직접 만들어 볼 수 있습니다.
+고친 뒤에도 ASan을 켠 채 다시 실행해서 보고서가 더 나오지 않는지 봅니다.
+
+stack-buffer-overflow는 [c/07_array.c](../../syntax/c/07_array.c)의 반복 조건 `i < n`을 `i <= n`으로 바꾸면 직접 만들어 볼 수 있습니다.

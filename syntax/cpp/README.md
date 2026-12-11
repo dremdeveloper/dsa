@@ -1,8 +1,12 @@
 # cpp
 
-책의 C 코드와 같은 내용을 C++로 옮긴 문법 예제 24개입니다. C++은 C 문법을 거의 그대로 쓰면서 스택, 큐, 힙, 해시 맵을 표준 라이브러리(STL)로 바로 쓸 수 있습니다. 그래서 C로 원리를 익힌 뒤 코딩 테스트를 C++로 준비하는 사람이 많습니다.
+책의 C 코드와 같은 내용을 C++로 옮긴 문법 예제 24개입니다.
 
-C의 포인터와 malloc은 C++에서 참조와 new, vector로 바뀝니다. 11번부터 15번까지를 C 파일과 나란히 읽으면 그 대응이 보입니다.
+C++은 C 문법을 거의 그대로 쓰면서 스택, 큐, 힙, 해시 맵을 표준 라이브러리(STL)로 바로 쓸 수 있습니다. 그래서 C로 원리를 익힌 뒤 코딩 테스트를 C++로 준비하는 사람이 많습니다.
+
+C의 포인터와 malloc은 C++에서 참조와 new, vector로 바뀝니다.
+
+11번부터 15번까지를 C 파일과 나란히 읽으면 그 대응이 보입니다.
 
 ## 실행 환경 준비
 
@@ -12,7 +16,11 @@ C의 포인터와 malloc은 C++에서 참조와 new, vector로 바뀝니다. 11�
 | macOS | 터미널에서 `xcode-select --install`을 실행해 명령줄 도구를 설치합니다. 이때 `g++` 명령은 clang++로 연결됩니다 | `g++ --version` |
 | 리눅스 (우분투) | `sudo apt install build-essential` | `g++ --version` |
 
-예제는 C++17로 컴파일합니다. 쓰는 C++17 기능은 조건문 안의 변수 선언(03번)과 `std::optional`(22번) 정도라서 Visual Studio 2019, gcc 8 이후면 충분합니다. Visual Studio는 기본값이 C++14이므로 프로젝트 속성의 C/C++ > 언어 > C++ 언어 표준을 "ISO C++17 표준" 이상으로 바꿉니다.
+예제는 C++17로 컴파일합니다.
+
+쓰는 C++17 기능은 조건문 안의 변수 선언(03번)과 `std::optional`(22번) 정도라서 Visual Studio 2019, gcc 8 이후면 충분합니다.
+
+Visual Studio는 기본값이 C++14이므로 프로젝트 속성의 C/C++ > 언어 > C++ 언어 표준을 "ISO C++17 표준" 이상으로 바꿉니다.
 
 ## 실행 방법
 
@@ -28,7 +36,9 @@ g++ -std=c++17 -Wall -Wextra -g -fsanitize=address,undefined -o 07_array 07_arra
 ./07_array
 ```
 
-24개 파일 모두 g++ 13(64비트 리눅스)에서 `-std=c++17 -Wall -Wextra -pedantic`으로 경고 없이 컴파일되고, 위 검사 옵션을 켜고도 오류 없이 실행됩니다. 23번의 난수는 표준 라이브러리 구현마다 달라서 Visual Studio에서는 Output과 다른 숫자가 나올 수 있습니다.
+24개 파일 모두 g++ 13(64비트 리눅스)에서 `-std=c++17 -Wall -Wextra -pedantic`으로 경고 없이 컴파일되고, 위 검사 옵션을 켜고도 오류 없이 실행됩니다.
+
+23번의 난수는 표준 라이브러리 구현마다 달라서 Visual Studio에서는 Output과 다른 숫자가 나올 수 있습니다.
 
 Visual Studio에서 한글이 깨지면 프로젝트 속성의 C/C++ > 명령줄 > 추가 옵션에 `/utf-8`을 넣습니다.
 
@@ -61,7 +71,9 @@ Visual Studio에서 한글이 깨지면 프로젝트 속성의 C/C++ > 명령줄
 | 23 | [23_time_random.cpp](23_time_random.cpp) | mt19937과 분포, 씨앗 값, chrono로 실행 시간 재기, 무작위 입력으로 두 정렬 결과 비교하기 |
 | 24 | [24_standard_library.cpp](24_standard_library.cpp) | stack, queue, priority_queue, map과 unordered_map, set, lower_bound |
 
-05번만 키보드 입력을 받습니다. 파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
+05번만 키보드 입력을 받습니다.
+
+파일 맨 아래 Input의 세 줄을 입력하거나 `input.txt`로 저장한 뒤 `./05_input_output < input.txt`로 실행합니다.
 
 ## 자주 막히는 곳
 
