@@ -1,0 +1,29 @@
+# C, C++ 빌드 결과
+*.o
+*.out
+*.exe
+*.dSYM/
+
+# 예제를 컴파일하면 확장자 없는 실행 파일이 생깁니다
+syntax/c/*
+!syntax/c/*.c
+!syntax/c/README.md
+syntax/cpp/*
+!syntax/cpp/*.cpp
+!syntax/cpp/README.md
+
+# Java
+*.class
+
+# Python
+__pycache__/
+*.pyc
+
+# 편집기와 운영체제
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 05번 예제를 실행할 때 만드는 입력 파일
+input.txt
