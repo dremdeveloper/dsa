@@ -13,7 +13,7 @@ gcc -g -fsanitize=address -o main main.c
 ./main
 ```
 
-윈도우의 MinGW gcc는 ASan을 지원하지 않습니다. WSL이나 비주얼 스튜디오의 `/fsanitize=address` 옵션을 씁니다. ASan을 쓸 수 없으면 터미널에 보인 내용을 `Segmentation fault` 한 줄이라도 그대로 넣습니다.
+윈도우의 MinGW gcc는 ASan을 지원하지 않습니다. WSL이나 Visual Studio의 `/fsanitize=address` 옵션을 씁니다. ASan을 쓸 수 없으면 터미널에 보인 내용을 `Segmentation fault` 한 줄이라도 그대로 넣습니다.
 
 ## 프롬프트
 
@@ -111,4 +111,6 @@ ASan 없이 컴파일하면 같은 코드가 `Segmentation fault (core dumped)` 
 | heap-use-after-free | free한 공간에 접근 | 노드를 free한 다음 `cur = cur->next`로 이동 |
 | detected memory leaks | 해제하지 않은 공간이 남음 | 리스트 전체를 해제하지 않고 종료 |
 
-stack-buffer-overflow는 [c/07_array.c](../../syntax/c/07_array.c)의 반복 조건 `i < n`을 `i <= n`으로 바꾸면 직접 만들어 볼 수 있습니다.
+## 확인하기
+
+고친 뒤에도 ASan을 켠 채 다시 실행해서 보고서가 더 나오지 않는지 봅니다. stack-buffer-overflow는 [c/07_array.c](../../syntax/c/07_array.c)의 반복 조건 `i < n`을 `i <= n`으로 바꾸면 직접 만들어 볼 수 있습니다.

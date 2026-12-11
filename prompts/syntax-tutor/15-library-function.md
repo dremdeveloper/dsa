@@ -52,4 +52,6 @@ C 표준 라이브러리 함수 {memset}을 정확히 알고 싶어.
 
 ## 확인하기
 
-원문도 함께 봅니다. 리눅스와 macOS에서는 터미널에 `man 3 memset`을 입력하면 설명서가 나옵니다. 운영체제와 상관없이 [cppreference의 C 부분](https://en.cppreference.com/w/c)에서도 볼 수 있습니다. 위 memset 결과(1, 0, -1, 0x3f로 채우기)는 gcc 13에서 16843009, 0, -1, 1061109567이 나오는 것을 확인했습니다.
+원문도 함께 봅니다. 리눅스와 macOS에서는 터미널에 `man 3 memset`을 입력하면 설명서가 나옵니다. 운영체제와 상관없이 [cppreference의 C 부분](https://en.cppreference.com/w/c)에서도 볼 수 있습니다.
+
+위 memset 결과(1, 0, -1, 0x3f로 채우기)는 gcc 13에서 16843009, 0, -1, 1061109567이 나오는 것을 확인했습니다.
