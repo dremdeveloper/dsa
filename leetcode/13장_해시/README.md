@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [1. Two Sum](0001_two_sum/README.md) | Easy | 해시로 짝을 찾는 가장 유명한 문제입니다. 짝을 먼저 찾고 나서 자기를 넣는 순서가 왜 중요한지 확인합니다. |
-| 2 | [217. Contains Duplicate](0217_contains_duplicate/README.md) | Easy | 해시 집합 하나로 끝나는 문제입니다. 정렬 풀이와 시간, 공간을 비교해 보기 좋습니다. |
-| 3 | [706. Design HashMap](0706_design_hashmap/README.md) | Easy | 라이브러리 없이 해시 맵을 만듭니다. 버킷을 나누고 연결 리스트로 충돌을 처리하는 체이닝을 직접 구현합니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | Easy | 해시로 짝을 찾는 가장 유명한 문제입니다. 짝을 먼저 찾고 나서 자기를 넣는 순서가 왜 중요한지 확인합니다. | [열기](two_sum/) |
+| 2 | [217. Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | 해시 집합 하나로 끝나는 문제입니다. 정렬 풀이와 시간, 공간을 비교해 보기 좋습니다. | [열기](contains_duplicate/) |
+| 3 | [706. Design HashMap](https://leetcode.com/problems/design-hashmap/) | Easy | 라이브러리 없이 해시 맵을 만듭니다. 버킷을 나누고 연결 리스트로 충돌을 처리하는 체이닝을 직접 구현합니다. | [열기](design_hashmap/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 

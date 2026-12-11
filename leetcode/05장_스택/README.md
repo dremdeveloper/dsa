@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [20. Valid Parentheses](0020_valid_parentheses/README.md) | Easy | 스택 활용의 첫 문제입니다. false가 되는 세 가지 경우를 모두 챙기는 연습이 됩니다. |
-| 2 | [155. Min Stack](0155_min_stack/README.md) | Medium | 스택 칸마다 최솟값을 같이 저장해 모든 연산을 O(1)로 만듭니다. C로 스택 구조체를 직접 설계해 봅니다. |
-| 3 | [739. Daily Temperatures](0739_daily_temperatures/README.md) | Medium | 단조 스택의 대표 문제입니다. 이중 반복문처럼 보이지만 O(n)인 이유를 따져 볼 수 있습니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | 스택 활용의 첫 문제입니다. false가 되는 세 가지 경우를 모두 챙기는 연습이 됩니다. | [열기](valid_parentheses/) |
+| 2 | [155. Min Stack](https://leetcode.com/problems/min-stack/) | Medium | 스택 칸마다 최솟값을 같이 저장해 모든 연산을 O(1)로 만듭니다. C로 스택 구조체를 직접 설계해 봅니다. | [열기](min_stack/) |
+| 3 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | Medium | 단조 스택의 대표 문제입니다. 이중 반복문처럼 보이지만 O(n)인 이유를 따져 볼 수 있습니다. | [열기](daily_temperatures/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 

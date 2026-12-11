@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [78. Subsets](0078_subsets/README.md) | Medium | 백트래킹의 기본 틀만으로 풀립니다. 결과에 복사본을 넣어야 하는 이유를 여기서 확인합니다. |
-| 2 | [46. Permutations](0046_permutations/README.md) | Medium | 순서가 다르면 다른 답이 되는 경우입니다. `used` 배열로 쓴 값을 표시하고 되돌리는 연습을 합니다. |
-| 3 | [39. Combination Sum](0039_combination_sum/README.md) | Medium | 같은 값을 여러 번 쓸 수 있어 다음 재귀의 시작 위치를 정확히 골라야 합니다. 정렬해 두고 가지치기하는 방법도 씁니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [78. Subsets](https://leetcode.com/problems/subsets/) | Medium | 백트래킹의 기본 틀만으로 풀립니다. 결과에 복사본을 넣어야 하는 이유를 여기서 확인합니다. | [열기](subsets/) |
+| 2 | [46. Permutations](https://leetcode.com/problems/permutations/) | Medium | 순서가 다르면 다른 답이 되는 경우입니다. `used` 배열로 쓴 값을 표시하고 되돌리는 연습을 합니다. | [열기](permutations/) |
+| 3 | [39. Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | 같은 값을 여러 번 쓸 수 있어 다음 재귀의 시작 위치를 정확히 골라야 합니다. 정렬해 두고 가지치기하는 방법도 씁니다. | [열기](combination_sum/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 

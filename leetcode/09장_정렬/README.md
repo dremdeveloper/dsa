@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [912. Sort an Array](0912_sort_an_array/README.md) | Medium | 병합 정렬을 직접 구현해 제출해 봅니다. 단순한 퀵 정렬이 느려지는 입력이 들어 있어 정렬 방법을 고르는 이유를 체감할 수 있습니다. |
-| 2 | [75. Sort Colors](0075_sort_colors/README.md) | Medium | 값이 세 종류뿐일 때 인덱스 세 개로 한 번에 정렬합니다. 퀵 정렬의 분할 단계와 닮은 생각입니다. |
-| 3 | [56. Merge Intervals](0056_merge_intervals/README.md) | Medium | 시작점으로 정렬하면 바로 앞 구간만 보면 되는 문제입니다. C의 `qsort` 비교 함수를 2차원 배열에 쓰는 연습도 됩니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [912. Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium | 병합 정렬을 직접 구현해 제출해 봅니다. 단순한 퀵 정렬이 느려지는 입력이 들어 있어 정렬 방법을 고르는 이유를 체감할 수 있습니다. | [열기](sort_an_array/) |
+| 2 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | 값이 세 종류뿐일 때 인덱스 세 개로 한 번에 정렬합니다. 퀵 정렬의 분할 단계와 닮은 생각입니다. | [열기](sort_colors/) |
+| 3 | [56. Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | 시작점으로 정렬하면 바로 앞 구간만 보면 되는 문제입니다. C의 `qsort` 비교 함수를 2차원 배열에 쓰는 연습도 됩니다. | [열기](merge_intervals/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 

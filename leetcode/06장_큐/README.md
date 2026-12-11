@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [933. Number of Recent Calls](0933_number_of_recent_calls/README.md) | Easy | 오래된 것부터 버리는 상황이 큐와 맞아떨어지는 것을 확인합니다. 구간 경계를 포함하는지 따지는 연습도 됩니다. |
-| 2 | [232. Implement Queue using Stacks](0232_implement_queue_using_stacks/README.md) | Easy | 스택 두 개로 순서를 뒤집어 큐를 만듭니다. 분할 상환 O(1)이 무슨 뜻인지 이해하기 좋은 문제입니다. |
-| 3 | [622. Design Circular Queue](0622_design_circular_queue/README.md) | Medium | 배열과 `%` 연산으로 원형 큐를 만듭니다. 비어 있음과 꽉 참을 구별하는 방법을 직접 정해야 합니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | 오래된 것부터 버리는 상황이 큐와 맞아떨어지는 것을 확인합니다. 구간 경계를 포함하는지 따지는 연습도 됩니다. | [열기](number_of_recent_calls/) |
+| 2 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | 스택 두 개로 순서를 뒤집어 큐를 만듭니다. 분할 상환 O(1)이 무슨 뜻인지 이해하기 좋은 문제입니다. | [열기](implement_queue_using_stacks/) |
+| 3 | [622. Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | Medium | 배열과 `%` 연산으로 원형 큐를 만듭니다. 비어 있음과 꽉 참을 구별하는 방법을 직접 정해야 합니다. | [열기](design_circular_queue/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 

@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [104. Maximum Depth of Binary Tree](0104_maximum_depth_of_binary_tree/README.md) | Easy | 트리 재귀의 기본 모양입니다. 빈 트리를 끝나는 조건으로 두는 습관을 들입니다. |
-| 2 | [102. Binary Tree Level Order Traversal](0102_binary_tree_level_order_traversal/README.md) | Medium | 큐로 층을 나눠 방문합니다. 10장의 그래프 BFS로 그대로 이어지는 방법입니다. |
-| 3 | [98. Validate Binary Search Tree](0098_validate_binary_search_tree/README.md) | Medium | BST 조건이 서브트리 전체에 걸린다는 점을 확인합니다. int 범위 끝 값을 다루는 함정도 있습니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | 트리 재귀의 기본 모양입니다. 빈 트리를 끝나는 조건으로 두는 습관을 들입니다. | [열기](maximum_depth_of_binary_tree/) |
+| 2 | [102. Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | 큐로 층을 나눠 방문합니다. 10장의 그래프 BFS로 그대로 이어지는 방법입니다. | [열기](binary_tree_level_order_traversal/) |
+| 3 | [98. Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | Medium | BST 조건이 서브트리 전체에 걸린다는 점을 확인합니다. int 범위 끝 값을 다루는 함정도 있습니다. | [열기](validate_binary_search_tree/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 LeetCode는 `TreeNode`를 미리 정의해 두므로 풀이 파일에는 주석으로만 적었습니다.
 

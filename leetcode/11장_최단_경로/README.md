@@ -6,13 +6,15 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 |
-|---|---|---|---|
-| 1 | [743. Network Delay Time](0743_network_delay_time/README.md) | Medium | 다익스트라를 그대로 쓰는 문제입니다. C는 배열 버전, Java와 Python은 우선순위 큐 버전으로 풀어 두 방식을 비교할 수 있습니다. |
-| 2 | [787. Cheapest Flights Within K Stops](0787_cheapest_flights_within_k_stops/README.md) | Medium | 경유 횟수 제한 때문에 다익스트라가 아니라 벨만-포드를 써야 합니다. 바퀴마다 지난 값만 쓰는 이유를 확인합니다. |
-| 3 | [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](1334_find_the_city_with_the_smallest_number_of_neighbors_at_a_threshold_distance/README.md) | Medium | 모든 쌍의 최단 거리가 필요한 플로이드-워셜 문제입니다. 반복문 순서와 무한대 값의 오버플로를 챙겨야 합니다. |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+|---|---|---|---|---|
+| 1 | [743. Network Delay Time](https://leetcode.com/problems/network-delay-time/) | Medium | 다익스트라를 그대로 쓰는 문제입니다. C는 배열 버전, Java와 Python은 우선순위 큐 버전으로 풀어 두 방식을 비교할 수 있습니다. | [열기](network_delay_time/) |
+| 2 | [787. Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/) | Medium | 경유 횟수 제한 때문에 다익스트라가 아니라 벨만-포드를 써야 합니다. 바퀴마다 지난 값만 쓰는 이유를 확인합니다. | [열기](cheapest_flights_within_k_stops/) |
+| 3 | [1334. Find the City With the Smallest Number of Neighbors at a Threshold Distance](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) | Medium | 모든 쌍의 최단 거리가 필요한 플로이드-워셜 문제입니다. 반복문 순서와 무한대 값의 오버플로를 챙겨야 합니다. | [열기](find_the_city_with_the_smallest_number_of_neighbors_at_a_threshold_distance/) |
 
-문제 폴더마다 해설(README.md)과 C, Java, Python 풀이가 있습니다.
+문제 이름을 누르면 LeetCode 문제로 갑니다.
+
+해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 ## 함께 보면 좋은 곳
 
