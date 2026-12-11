@@ -11,7 +11,8 @@ leetcode/
 ├── 02장_자료구조를_위한_C언어_문법/
 │   ├── README.md                    이 장의 문제 목록과 추천한 이유
 │   └── running_sum_of_1d_array/
-│       ├── README.md                해설
+│       ├── README.md                문제 요약
+│       ├── hint.md                  풀이 방향, 함정, 복잡도
 │       ├── solution.c
 │       ├── Solution.java
 │       └── solution.py
@@ -20,9 +21,9 @@ leetcode/
 
 문제 폴더 이름은 LeetCode 문제 이름을 소문자와 밑줄로 쓴 것입니다. 문제 번호는 장 README의 표에 있습니다.
 
-해설에는 문제 요약, 이 방법을 고른 근거, 함정, 문제가 요구하는 복잡도, 우리 코드의 복잡도를 적었습니다. 함정이 없는 문제는 그 항목을 비워 두었습니다.
+문제 폴더의 README.md에는 문제 요약만 있습니다.
 
-문제 요약을 뺀 나머지 항목은 풀이의 힌트가 되므로 접어 두었습니다. 직접 풀어 본 뒤에 펼쳐 보세요.
+이 방법을 고른 근거, 함정, 문제가 요구하는 복잡도, 우리 코드의 복잡도는 풀이의 힌트가 되므로 hint.md에 따로 두었습니다. 함정이 없는 문제는 그 항목을 비워 두었습니다. 직접 풀어 본 뒤에 열어 보세요.
 
 표의 문제 번호를 누르면 LeetCode 문제로 바로 갑니다.
 
@@ -42,6 +43,8 @@ leetcode/
 | [11장_최단_경로](11장_최단_경로/README.md) | [743](https://leetcode.com/problems/network-delay-time/), [787](https://leetcode.com/problems/cheapest-flights-within-k-stops/), [1334](https://leetcode.com/problems/find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance/) |
 | [12장_백트래킹](12장_백트래킹/README.md) | [78](https://leetcode.com/problems/subsets/), [46](https://leetcode.com/problems/permutations/), [39](https://leetcode.com/problems/combination-sum/) |
 | [13장_해시](13장_해시/README.md) | [1](https://leetcode.com/problems/two-sum/), [217](https://leetcode.com/problems/contains-duplicate/), [706](https://leetcode.com/problems/design-hashmap/) |
+| [14장_동적_계획법](14장_동적_계획법/README.md) | [70](https://leetcode.com/problems/climbing-stairs/), [198](https://leetcode.com/problems/house-robber/), [322](https://leetcode.com/problems/coin-change/) |
+| [15장_그리디](15장_그리디/README.md) | [455](https://leetcode.com/problems/assign-cookies/), [860](https://leetcode.com/problems/lemonade-change/), [435](https://leetcode.com/problems/non-overlapping-intervals/) |
 
 ## 풀이 코드 쓰는 법
 
@@ -57,4 +60,4 @@ LeetCode 제출 창에서 언어는 C, Java, Python3를 고릅니다.
 
 장 README의 표에 적은 순서대로 풀기를 권합니다. 앞 문제에서 쓴 방법을 뒤 문제가 이어받도록 골랐습니다.
 
-막히면 바로 해설을 보지 말고 [시뮬레이션 프롬프트](../prompts/ds-simulator/README.md)로 예제 입력을 한 단계씩 따라가 봅니다.
+막히면 바로 hint.md를 보지 말고 [시뮬레이션 프롬프트](../prompts/ds-simulator/README.md)로 예제 입력을 한 단계씩 따라가 봅니다.

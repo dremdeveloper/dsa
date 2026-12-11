@@ -6,7 +6,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
 |---|---|---|---|---|
 | 1 | [912. Sort an Array](https://leetcode.com/problems/sort-an-array/) | Medium | 병합 정렬을 직접 구현해 제출해 봅니다. 단순한 퀵 정렬이 느려지는 입력이 들어 있어 정렬 방법을 고르는 이유를 체감할 수 있습니다. | [열기](sort_an_array/) |
 | 2 | [75. Sort Colors](https://leetcode.com/problems/sort-colors/) | Medium | 값이 세 종류뿐일 때 인덱스 세 개로 한 번에 정렬합니다. 퀵 정렬의 분할 단계와 닮은 생각입니다. | [열기](sort_colors/) |
@@ -14,7 +14,7 @@
 
 문제 이름을 누르면 LeetCode 문제로 갑니다.
 
-해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
+C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
 
 ## 함께 보면 좋은 곳
 

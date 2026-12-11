@@ -6,7 +6,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
 |---|---|---|---|---|
 | 1 | [933. Number of Recent Calls](https://leetcode.com/problems/number-of-recent-calls/) | Easy | 오래된 것부터 버리는 상황이 큐와 맞아떨어지는 것을 확인합니다. 구간 경계를 포함하는지 따지는 연습도 됩니다. | [열기](number_of_recent_calls/) |
 | 2 | [232. Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | Easy | 스택 두 개로 순서를 뒤집어 큐를 만듭니다. 분할 상환 O(1)이 무슨 뜻인지 이해하기 좋은 문제입니다. | [열기](implement_queue_using_stacks/) |
@@ -14,7 +14,7 @@
 
 문제 이름을 누르면 LeetCode 문제로 갑니다.
 
-해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
+C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
 
 ## 함께 보면 좋은 곳
 

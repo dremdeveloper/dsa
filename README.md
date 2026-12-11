@@ -18,6 +18,7 @@ barobaro_dsa/
 ├── prompts/             AI에게 붙여 넣어 쓰는 공부용 프롬프트
 │   ├── syntax-tutor/    C 문법이 막혔을 때 (16개)
 │   └── ds-simulator/    자료구조가 움직이는 과정을 따라갈 때 (16개)
+├── leetcode/            장별 추천 LeetCode 문제와 C, Java, Python 풀이 (14개 장, 42문제)
 └── assets/              README에 쓰는 이미지
 ```
 
@@ -53,6 +54,7 @@ ChatGPT, Claude, Gemini 같은 대화형 AI라면 어디에 붙여 넣어도 됩
 | 자료구조가 머릿속에 그려지지 않는다 | [연산 순서대로 그려 보기](prompts/ds-simulator/01-operations.md) |
 | 내가 짠 코드가 맞는지 모르겠다 | [내가 짠 코드 검토받기](prompts/syntax-tutor/11-review-my-code.md) |
 | AI가 짜 준 코드를 그대로 써도 될지 모르겠다 | [AI가 짜 준 코드를 내 것으로 만들기](prompts/syntax-tutor/16-own-ai-code.md) |
+| 장을 다 읽고 연습 문제를 더 풀고 싶다 | [leetcode](leetcode/README.md)의 장별 문제 |
 
 나머지 프롬프트는 [syntax-tutor](prompts/syntax-tutor/README.md)와 [ds-simulator](prompts/ds-simulator/README.md)의 목록에서 상황별로 찾습니다.
 

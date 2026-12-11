@@ -6,7 +6,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
 |---|---|---|---|---|
 | 1 | [206. Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | Easy | `prev`, `cur`, `next` 세 포인터를 움직이는 연결 리스트의 기본기입니다. 다른 문제의 한 단계로도 자주 쓰입니다. | [열기](reverse_linked_list/) |
 | 2 | [21. Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | 결과 리스트 앞에 가짜 노드를 두는 방법을 익힙니다. 첫 노드를 따로 처리하는 조건문이 사라집니다. | [열기](merge_two_sorted_lists/) |
@@ -14,7 +14,7 @@
 
 문제 이름을 누르면 LeetCode 문제로 갑니다.
 
-해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
+C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
 
 LeetCode는 `ListNode`를 미리 정의해 두므로 풀이 파일에는 주석으로만 적었습니다.
 

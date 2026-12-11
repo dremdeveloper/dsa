@@ -6,7 +6,7 @@
 
 ## 문제
 
-| 순서 | 문제 | 난이도 | 추천한 이유 | 해설과 풀이 |
+| 순서 | 문제 | 난이도 | 추천한 이유 | 풀이 |
 |---|---|---|---|---|
 | 1 | [88. Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | 정렬된 두 배열을 합치는 병합을 배열 뒤쪽부터 채웁니다. 앞에서부터 채우면 값을 덮어쓰는 이유를 직접 확인할 수 있습니다. | [열기](merge_sorted_array/) |
 | 2 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | 배열 회전을 뒤집기 세 번으로 바꿔 생각합니다. k가 길이보다 큰 경우처럼 인덱스 범위를 따지는 연습이 됩니다. | [열기](rotate_array/) |
@@ -14,7 +14,7 @@
 
 문제 이름을 누르면 LeetCode 문제로 갑니다.
 
-해설과 C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 직접 풀어 본 뒤에 열어 보세요.
+C, Java, Python 풀이는 문제 이름으로 된 폴더에 있습니다. 풀이 방향과 함정, 복잡도는 그 폴더의 hint.md에 따로 두었습니다.
 
 ## 함께 보면 좋은 곳
 

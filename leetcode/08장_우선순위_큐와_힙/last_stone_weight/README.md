@@ -10,46 +10,9 @@ Easy, [LeetCode 문제](https://leetcode.com/problems/last-stone-weight/)
 
 `[2, 7, 4, 1, 8, 1]`이면 8과 7이 부딪쳐 1이 남고, 이런 식으로 계속해 마지막에 1이 남습니다.
 
-아래 항목은 풀이의 힌트가 되므로 접어 두었습니다. 문제를 직접 풀어 본 뒤에 펼쳐 보세요.
+## 파일
 
-<details>
-<summary><b>이 방법을 고른 근거</b></summary>
-
-매 단계 "지금 가장 큰 값 두 개"를 꺼내고, 새 값을 다시 넣어야 합니다.
-
-정렬은 한 번 해 두면 끝이 아니라, 새 돌이 들어올 때마다 다시 자리를 찾아야 합니다. 최대 힙은 최댓값 꺼내기와 값 넣기를 모두 O(log n)에 하므로 이런 상황에 맞습니다.
-
-C에는 힙이 없어서 배열로 최대 힙을 직접 만들었습니다. 0번 칸부터 쓰므로 i번 칸의 부모는 `(i - 1) / 2`, 자식은 `2i + 1`과 `2i + 2`입니다. 넣을 때는 맨 끝에 넣고 부모보다 크면 올리고, 꺼낼 때는 맨 끝 값을 루트로 옮기고 큰 자식보다 작으면 내립니다.
-
-Java의 `PriorityQueue`와 Python의 `heapq`는 기본이 최소 힙입니다. Java는 `Collections.reverseOrder()`로 순서를 뒤집고, Python은 값을 음수로 바꿔 넣어 최대 힙처럼 씁니다.
-
-</details>
-
-<details>
-<summary><b>함정</b></summary>
-
-마지막에 돌이 하나도 남지 않을 수 있습니다.
-
-`[2, 2]`처럼 두 돌이 같으면 힙이 비어 0을 돌려줘야 합니다. 빈 힙에서 맨 위 값을 읽지 않도록 크기를 먼저 확인합니다.
-
-</details>
-
-<details>
-<summary><b>요구하는 복잡도</b></summary>
-
-여기서 n은 돌의 개수입니다.
-
-돌은 최대 30개라 매번 정렬하는 O(n^2 log n) 풀이도 통과합니다.
-
-이 문제를 고른 이유는 시간 제한보다 힙을 써 보는 연습에 있습니다. 돌이 많아지면 매번 정렬하는 풀이와 힙 풀이의 차이가 커집니다.
-
-</details>
-
-<details>
-<summary><b>우리 코드의 복잡도</b></summary>
-
-시간은 처음에 n개를 넣는 데 O(n log n), 부딪치기가 최대 n번이고 한 번에 O(log n)이라 전체 O(n log n)입니다.
-
-공간은 힙 배열 n칸이라 O(n)입니다.
-
-</details>
+- [hint.md](hint.md): 이 방법을 고른 근거, 함정, 요구하는 복잡도, 우리 코드의 복잡도. 직접 풀어 본 뒤에 열어 보세요.
+- [solution.c](solution.c): C 풀이
+- [Solution.java](Solution.java): Java 풀이
+- [solution.py](solution.py): Python 풀이
